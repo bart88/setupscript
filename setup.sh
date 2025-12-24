@@ -24,7 +24,7 @@ brew install \
     yt-dlp
 
 # Configure git
-git config --global user.name "Chris Barton"
-git config --global user.email "chris.barton@rezdy.com"
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
 
 echo "Setup complete! Now import your browser passwords manually."
